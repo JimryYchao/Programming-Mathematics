@@ -1,0 +1,29 @@
+__others
+
+_REF_
+_TMP_
+[rR]elease
+[dD]ebug
+
+test
+
+
+# C EXE
+*.exe
+
+*.tar
+*.zip
+*.xz
+*.tar.xz
+
+.vscode
+.vs
+
+# C test scripts
+[Tt]estSrc/
+clib-test/
+
+TODO
+TODO.md
+.idea/
+
